@@ -162,3 +162,26 @@ tr:nth-child(even) {
 		font-weight: bold;
 	}
 }
+
+/* custom pointer: purple ring + dot in place of the default arrow */
+@media (pointer: fine) {
+	html {
+		cursor: url("cursor.svg") 16 16, url("cursor.png") 16 16, auto;
+	}
+
+	/* keep the native cursors where they carry information */
+	p, li, td, th, h1, h2, h3, label {
+		cursor: text;
+	}
+
+	a, button, [role="button"] {
+		cursor: pointer;
+	}
+}
+
+/* high-contrast themes: fall back to the system arrow */
+@media (forced-colors: active) {
+	html {
+		cursor: auto;
+	}
+}
