@@ -170,7 +170,7 @@ tr:nth-child(even) {
 	}
 
 	/* keep the native cursors where they carry information */
-	p, li, td, th, h1, h2, h3, label {
+	p, li, td, h1, h3, label {
 		cursor: text;
 	}
 
